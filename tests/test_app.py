@@ -40,6 +40,11 @@ class FazerLoginTests(unittest.TestCase):
             fazer_login("' OR 1=1 --", "qualquer"), "Acesso Negado!"
         )
 
+    def test_entrada_com_sintaxe_sql_na_senha_nao_burla_autenticacao(self):
+        self.assertEqual(
+            fazer_login("aluna", "' OR 1=1 --"), "Acesso Negado!"
+        )
+
     def test_entradas_que_nao_sao_texto_negam_acesso(self):
         self.assertEqual(fazer_login(None, "senha-segura"), "Acesso Negado!")
 

@@ -33,10 +33,13 @@ Nesta especialização, o agente foi configurado para atuar como um analista/men
 
 ## Diretório Criado
 
-Foi criado o diretório **prints/** para comprovação dos testes com o agente.
+Foram criados os diretórios **prints/**, para comprovação dos testes com o agente, e **reviews** (dentro do diretório _docs/_) para os arquivos MD de revisão de código.
 
+- [Resposta do Agente](./docs/reviews/ANALISE_SEGURANCA_APP.md): arquivo com a resposta ao prompt usado.
 - [prints/sql-injection](./prints/sql-injection.png): arquivo que mostra o código vulnerável criado em aula.
-- [prints/questionário-de-segurança](./prints/questionário-de-segurança.png)
+- [prints/questionário-de-segurança](./prints/questionário-de-segurança.png): questões que o agente faz antes de decidir pela execução do prompt.
+- [prints/resposta-do-agente](./prints/resposta-do-agente.png): resposta dada pelo agente ao prompt solicitado.
+- [prints/vulnerabilidade-consertada](./prints/vulnerabilidade-removida.png): código modificado pelo agente com intuito de remover a vulnerabilidade (SQL Injection) encontrada.
 
 ## 🚀 Melhoria Implementada
 
@@ -45,6 +48,14 @@ Além do fluxo básico de triagem, foi implementada a **padronização da saída
 - **Impacto** (`Baixo`, `Médio`, `Alto`, `Crítico`) — baseado nos pilares da Tríade CIA afetados;
 - **Probabilidade** (`Baixa`, `Média`, `Alta`) — baseada na exposição do ativo e facilidade de exploração;
 - **Severidade Final** — cruzamento entre impacto e probabilidade para orientar a prioridade de remediação.
+
+## Prompt Testado
+
+```
+Leia o arquivo app.py na pasta agent/.
+Identifique se existe alguma vulnerabilidade crítica, explique como um atacante poderia explorá-la,
+cite a técnica correspondente no MITRE ATT&CK, crie um arquivo na raiz do projeto com a explicação citada anteriormente e reescreva o código corrigindo a falha de forma segura.
+```
 
 ---
 
