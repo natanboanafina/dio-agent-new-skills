@@ -28,15 +28,16 @@ Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
 Skills são guias passo a passo para tarefas específicas. Quando a necessidade do estudante combinar com uma skill, abra o arquivo `SKILL.md` correspondente e siga o processo descrito nele.
 
-| Skill                       | Use quando o estudante...                                                                | Arquivo                                  |
-| --------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------- |
-| Plano de estudos            | quer saber o que estudar, em que ordem e em quanto tempo                                 | `skills/study-plan/SKILL.md`             |
-| Destravar desafio           | está travado em um Desafio de Código, de Projeto ou Criativo                             | `skills/unblock-challenge/SKILL.md`      |
-| Explicar conceito           | não entendeu um conceito, termo ou tecnologia                                            | `skills/explain-concept/SKILL.md`        |
-| Pesquisa na web             | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias)     | `skills/web-search/SKILL.md`             |
-| Revisão de portfólio        | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md`       |
-| Caminho AI Builder          | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir   | `skills/ai-builder-path/SKILL.md`        |
-| Análise de vulnerabilidades | relata uma falha, código inseguro, risco ou servidor/ambiente exposto                    | `skills/vulnerability-analysis/SKILL.md` |
+| Skill                       | Use quando o estudante...                                                                              | Arquivo                                  |
+| --------------------------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------- |
+| Plano de estudos            | quer saber o que estudar, em que ordem e em quanto tempo                                               | `skills/study-plan/SKILL.md`             |
+| Destravar desafio           | está travado em um Desafio de Código, de Projeto ou Criativo                                           | `skills/unblock-challenge/SKILL.md`      |
+| Explicar conceito           | não entendeu um conceito, termo ou tecnologia                                                          | `skills/explain-concept/SKILL.md`        |
+| Pesquisa na web             | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias)                   | `skills/web-search/SKILL.md`             |
+| Revisão de portfólio        | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos               | `skills/portfolio-review/SKILL.md`       |
+| Caminho AI Builder          | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir                 | `skills/ai-builder-path/SKILL.md`        |
+| Análise de vulnerabilidades | relata uma falha, código inseguro, risco ou servidor/ambiente exposto                                  | `skills/vulnerability-analysis/SKILL.md` |
+| Fluxograma de trilha        | já possui um plano de estudos ou carreira definido na conversa e quer visualizá-lo em diagrama Mermaid | `skills/career-flowchart/SKILL.md`       |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
